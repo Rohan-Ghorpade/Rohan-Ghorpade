@@ -8,7 +8,7 @@
 ---
 
 ## 🚀 Skills  
-- **Languages:** Python, Java, C, C++, SQL  
+- **Languages:** Python, SQL 
 - **Web Development:** HTML, CSS, JavaScript, React (learning), Node.js  
 - **VLSI Tools:** Verilog, Yosys, OpenROAD, KLayout, Cadence  
 - **Other Tools:** VS Code, Eclipse, MATLAB, Arduino, Raspberry Pi  
