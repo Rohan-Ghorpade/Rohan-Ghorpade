@@ -9,7 +9,7 @@
 
 ## 🚀 Skills  
 - **Languages:** Python, SQL 
-- **Web Development:** HTML, CSS, JavaScript, React (learning), Node.js  
+- **Web Development:** HTML, CSS, JavaScript, React (learning), django
 - **VLSI Tools:** Verilog, Yosys, OpenROAD, KLayout, Cadence  
 - **Other Tools:** VS Code, Eclipse, MATLAB, Arduino, Raspberry Pi  
 
@@ -29,7 +29,7 @@
 
 ## 📌 Projects  
 - **[Blood Bank Management System](https://github.com/Rohan-Ghorpade/Blood-Bank-Management-System)**  
-  🔹 Real-time monitoring + WebApp using HTML5, CSS3, JavaScript, ESP8266.
+  🔹 Real-time monitoring + WebApp using HTML5, CSS3, JavaScrip.
 
 - **[Shopping Website](https://github.com/Rohan-Ghorpade/Shopping-Website)**  
   🔹 Built product browsing, add-to-cart, and checkout system with HTML, CSS, JavaScript. 
