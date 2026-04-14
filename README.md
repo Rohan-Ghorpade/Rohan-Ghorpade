@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Rohan S Ghorpade  
 
 🎓 Electronics and Communication Engineering student at **CMR Institute of Technology, Bengaluru** (2022–2025)  
-💻 Passionate about **Full Stack Web Development, VLSI Design, and Embedded Systems**  
+💻 Passionate about **Python Full Stack Web Development**  
 🌱 Currently learning **React, Node.js, and Cloud Deployment**  
 📫 Reach me at: **rohanghorpade0306@gmail.com**  
 
