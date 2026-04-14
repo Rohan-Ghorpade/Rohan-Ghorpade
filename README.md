@@ -1,44 +1,111 @@
 # 👋 Hi, I'm Rohan S Ghorpade  
 
 🎓 Electronics and Communication Engineering student at **CMR Institute of Technology, Bengaluru** (2022–2025)  
-💻 Passionate about **Python Full Stack Web Development**  
-🌱 Currently learning **React, Node.js, and Cloud Deployment**  
+📊 CGPA: **7.92**  
+💻 Passionate about **Python Full Stack Development & AI-based Applications**  
+🌱 Currently learning **Advanced React, Django, REST APIs & Cloud Deployment**  
+🚀 Exploring **AI Integration (LLMs), Chatbots & Scalable Web Apps**  
 📫 Reach me at: **rohanghorpade0306@gmail.com**  
 
 ---
 
 ## 🚀 Skills  
-- **Languages:** Python, SQL 
-- **Web Development:** HTML, CSS, JavaScript, React (learning), django
-- **VLSI Tools:** Verilog, Yosys, OpenROAD, KLayout, Cadence  
-- **Other Tools:** VS Code, Eclipse, MATLAB, Arduino, Raspberry Pi  
+
+### 👨‍💻 Programming & Databases  
+- Python, Java, JavaScript, SQL  
+- MySQL, OracleSQL  
+
+### 🌐 Web Development  
+- HTML5, CSS3, JavaScript  
+- React.js (Vite), Django  
+- REST API Development  
+- JWT Authentication  
+
+### ⚙️ Tools & Technologies  
+- Git, GitHub, VS Code, Eclipse  
+- MATLAB, Arduino, Raspberry Pi  
+- VLSI Tools: Verilog, Yosys, OpenROAD, KLayout, Cadence  
+
+### 🌍 Other Skills  
+- Problem Solving  
+- Team Collaboration  
+- Communication  
+- Time Management  
 
 ---
 
 ## 💼 Internships  
-- **InnovaSkills of Technologies (Oct 2023 – Jan 2024)**  
-  Built a responsive **Blood Bank WebApp** with real-time updates.  
 
-- **Centre of Excellence, CMRIT (Apr 2022 – May 2022)**  
-  Developed a **Shopping Website** with product browsing, cart, and checkout.  
+### 🧑‍💻 Dhee Coding Lab (Sep 2025 – Present)  
+- Working as a **Python Full Stack Developer Intern**  
+- Building responsive web applications using **React, Django & SQL**  
+- Handling both **frontend & backend modules**  
+- Writing clean, scalable, and maintainable code  
 
-- **Rooman Technologies (Oct 2024 – Mar 2025)**  
-  Worked on **VLSI design implementation** and debugging using Yosys & OpenROAD.  
+### 💻 InnovaSkills of Technologies (Oct 2023 – Jan 2024)  
+- Built a **Blood Bank Web Application**  
+- Implemented responsive UI with **HTML, CSS, JavaScript**  
+- Ensured cross-browser compatibility and optimized performance  
+
+### 🛒 Centre of Excellence, CMRIT (Apr 2022 – May 2022)  
+- Developed a **Shopping Website**  
+- Features: Product browsing, Cart, Checkout  
+- Focused on **UI/UX and interactivity**  
 
 ---
 
 ## 📌 Projects  
-- **[Blood Bank Management System](https://github.com/Rohan-Ghorpade/Blood-Bank-Management-System)**  
-  🔹 Real-time monitoring + WebApp using HTML5, CSS3, JavaScrip.
 
-- **[Shopping Website](https://github.com/Rohan-Ghorpade/Shopping-Website)**  
-  🔹 Built product browsing, add-to-cart, and checkout system with HTML, CSS, JavaScript. 
+### 🤖 Contract Assistant AI Chatbot  
+🔗 *(Add GitHub link if available)*  
+- Built an **AI-powered chatbot** using **React + Django**  
+- Integrated **Ollama (Llama 2 7B)** for intelligent responses  
+- Implemented **real-time chat system & API handling**  
+- Focused on smooth UX and conversational flow  
 
-- **[Smartphone Oscilloscope (Raspberry Pi Pico)](https://github.com/Rohan-Ghorpade/Smartphone-Oscilloscope-Pico)**  
-  🔹 Designed low-cost oscilloscope using Arduino, Raspberry Pi, and Scoopy.   
+**Key Learnings:**  
+AI Integration, REST APIs, Real-time systems, UI/UX  
 
-- **[Other Projects](https://github.com/Rohan-Ghorpade?tab=repositories)**  
-  🔹 Explore more of my work here. 
+---
+
+### 📄 Assessment Management System  
+🔗 *(Add GitHub link if available)*  
+- Full-stack system for managing assessments  
+- Implemented **JWT Authentication & secure login**  
+- Built dashboard using **React.js**  
+- Generated dynamic PDF reports using **Puppeteer**  
+
+**Key Learnings:**  
+JWT Auth, Full-stack architecture, PDF automation  
+
+---
+
+### 🩸 Blood Bank Management System  
+🔗 https://github.com/Rohan-Ghorpade/Blood-Bank-Management-System  
+- Real-time monitoring system  
+- Built with HTML, CSS, JavaScript  
+- Focused on usability and responsiveness  
+
+---
+
+### 🛍️ Shopping Website  
+🔗 https://github.com/Rohan-Ghorpade/Shopping-Website  
+- Product browsing and cart system  
+- Fully responsive frontend design  
+
+---
+
+### 📡 Smartphone Oscilloscope  
+🔗 https://github.com/Rohan-Ghorpade/Smartphone-Oscilloscope-Pico  
+- Built low-cost oscilloscope using **Raspberry Pi & Arduino**  
+- Integrated hardware + software system  
+
+---
+
+### 📂 More Projects  
+🔗 https://github.com/Rohan-Ghorpade?tab=repositories  
+
+---
 
 ## 🏆 Certifications  
 - Full Stack Web Development – Innova Skills (2023)  
@@ -56,8 +123,16 @@
 ---
 
 ## 🌐 Connect with me  
-- **GitHub:** [github.com/Rohan-Ghorpade](https://github.com/Rohan-Ghorpade)  
-- **LinkedIn:** [linkedin.com/in/rohan-s-ghorpade-6b0bb7202](https://linkedin.com/in/rohan-s-ghorpade-6b0bb7202)  
+- 🔗 GitHub: https://github.com/Rohan-Ghorpade  
+- 💼 LinkedIn: https://linkedin.com/in/rohan-s-ghorpade-6b0bb7202  
+
+---
+
+## 🌟 Interests  
+- AI & Full Stack Development  
+- Web Technologies & Cloud  
+- IoT & Embedded Systems  
+- Drawing, Gaming, Video Editing  
 
 ---
 
